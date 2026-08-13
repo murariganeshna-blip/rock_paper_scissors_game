@@ -18,7 +18,9 @@ while True:
 
     if choice_user == comp_choice:
         print("Tie")
-    elif (choice_user == "r" and comp_choice == "s") or (choice_user == "s" and comp_choice == "p") or (choice_user == "p" and comp_choice == "r"):
+    elif ( (choice_user == "r" and comp_choice == "s") or 
+          (choice_user == "s" and comp_choice == "p") or 
+          (choice_user == "p" and comp_choice == "r")):
         print("You won")
         user_wins[0]+=1
     else:
